@@ -1,7 +1,7 @@
 # Tech Layoffs Data Analysis
 
 ## Project Overview
-This project analyzes global tech layoffs using Python and data analysis techniques.
+This project analyses global tech layoffs using Python and data analysis techniques.
 
 ## Tools Used
 - Python
@@ -21,4 +21,4 @@ README.md - project documentation
 - Clean messy data
 - Perform exploratory data analysis
 - Identify layoff trends
-- Visualize key insights
+- Visualise key insights
