@@ -12,9 +12,9 @@ This project analyzes global tech layoffs using Python and data analysis techniq
 - VS Code
 
 ## Project Structure
-layoffs.csv - raw dataset
-layoffs_analysis.ipynb - analysis notebook, charts and visualizations
-cleaned_layoffs.csv - cleaned data
+- (Data) layoffs.csv - raw dataset
+- (Data) cleaned_layoffs.csv - cleaned data
+- (Notebook) layoffs_analysis.ipynb - analysis notebook, charts and visualisations
 README.md - project documentation
 
 ## Objectives
